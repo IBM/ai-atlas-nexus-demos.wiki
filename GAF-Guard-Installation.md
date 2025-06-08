@@ -15,14 +15,21 @@ Set up `conda` or any python virtual environment and install GAF-Guard
 
 1. Update the config variables and inference engine params in the server config file. Start your LLM server viz. ollama, vllm. Update LLM server credentials in `app/cli/server_config.yaml`.
 
-   - `nano app/cli/server_config.yaml`
+```shell
+nano app/cli/server_config.yaml
+```
 
 2. Start the GAF-Guard server
 
-   - `python app/cli/server.py --config-file app/cli/server_config.yaml --host localhost --port 8000`
+```python
+python app/cli/server.py --config-file app/cli/server_config.yaml --host localhost --port 8000
+```
 
 3. Open another terminal, start the GAF-Guard client
-   - `python app/cli/client.py --host localhost --port 8000`
+
+```python
+python app/cli/client.py --host localhost --port 8000
+```
 
 4. Enter `User Intent` and follow the on-screen instructions.
 
