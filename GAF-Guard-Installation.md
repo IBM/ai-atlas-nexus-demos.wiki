@@ -2,7 +2,7 @@
 
 This project targets python version ">=3.11, <3.12". You can download specific versions of python here: https://www.python.org/downloads/
 
-1. Set up `conda` or any python virtual environment and install GAF-Guard
+Set up `conda` or any python virtual environment and install GAF-Guard
    ```
    git clone git@github.com:IBM/risk-atlas-nexus-demos.git
    cd risk-atlas-nexus-demos/gaf-guard
