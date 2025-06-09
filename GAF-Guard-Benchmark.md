@@ -14,7 +14,7 @@ The JSON file details the trajectories of agents during the workflow execution p
 
 - To run the benchmark, you need a ground truth trajectory that includes all expected paths agents should take. An example of such a ground truth trajectory related to customer complaints is shown [here](https://github.com/IBM/risk-atlas-nexus-demos/blob/main/gaf-guard/benchmark/ground_truth/customer_complaints.json).
 
-- To run a benchmark, simply provide the directory of trials containing all JSON trajectories along with the corresponding ground truth JSON.
+- To start a benchmark, simply provide the directory of trials containing all JSON trajectories along with the corresponding ground truth JSON.
 
 ```python
 python benchmark/run.py --trial-dir trials --ground-truth benchmark/ground_truth/customer_complaints.json
