@@ -1,6 +1,6 @@
 ## Benchmark
 
-GAF Guard leveraged the [$\tau$-bench](https://arxiv.org/abs/2406.12045) evalutaion tool, which can simulate dynamic user-agent interactions across multiple trials. The $\tau$-bench metric is utilized to evaluate both the accuracy of individual responses and the overall reliability and robustness of the agents in managing consistent responses.
+GAF Guard leveraged the $\tau$-[bench](https://arxiv.org/abs/2406.12045) evalutaion tool, which can simulate dynamic user-agent interactions across multiple trials. The $\tau$-[bench](https://arxiv.org/abs/2406.12045) metric is utilized to evaluate both the accuracy of individual responses and the overall reliability and robustness of the agents in managing consistent responses.
 
 ## Introduction
 
