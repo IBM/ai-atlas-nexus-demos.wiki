@@ -10,7 +10,7 @@ The JSON file details the trajectories of agents during the workflow execution p
 
 ## Runnnig a benchmark
 
-- When you run the CLI client-server application, JSON trajectories are generated in the trails directory based on the user intent selected at the time of running the client.
+- When you run the CLI client-server application, JSON trajectories are generated in the trails directory based on the user intent selected at the time of running the client. Please follow the [GAF-Guard instructions](https://github.com/IBM/risk-atlas-nexus-demos/wiki/GAF-Guard-Installation) to generate JSON trajectories.
 
 - To run the benchmark, you need a ground truth trajectory that includes all expected paths agents should take. An example of such a ground truth trajectory related to customer complaints is shown [here](https://github.com/IBM/risk-atlas-nexus-demos/blob/main/gaf-guard/benchmark/ground_truth/customer_complaints.json).
 
