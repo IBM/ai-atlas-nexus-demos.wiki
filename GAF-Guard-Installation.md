@@ -33,4 +33,4 @@ python app/cli/client.py --host localhost --port 8000
 
 4. Enter `User Intent` and follow the on-screen instructions.
 
-5. Example Chain of Thought (CoT) and user prompts are located in `gaf-guard/gaf_guard/data`
+5. Example Chain of Thought (CoT) and user prompts are located in `gaf_guard/data`
