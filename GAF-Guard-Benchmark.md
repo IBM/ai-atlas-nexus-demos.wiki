@@ -17,5 +17,5 @@ The JSON file details the trajectories of agents during the workflow execution p
 - To start a benchmark, simply provide the directory of trials containing all JSON trajectories.
 
 ```python
-python app/cli/run_benchmark.py --host localhost --port 8000 --trial-dir trials
+python apps/cli/run_benchmark.py --host localhost --port 8000 --trial-dir trials
 ```
